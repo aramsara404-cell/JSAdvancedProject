@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    width: 100vw;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+header {
+    background: rgb(37, 36, 36);
+    height: 8rem;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme_btn {
+    color: white;
+    background: rgb(0, 178, 53);
+    padding: .5rem;
+    border-radius: .5rem;
+    border: none;
+}
+
+#products {
+    width: 90%;
+    border-radius: .5rem;
+    border: 1px solid #353535;
+    display: flex;
+    flex: wrap;
+    gap: 1.3rem
+}
+
+.product_card {
+    color: rgb(16, 13, 13);
+    background: rgb(160, 211, 176);
+    padding: .5rem;
+    border-radius: .8rem;
+    box-shadow: 10px 10px 10px #353535;
+    width: 50%;
+    height: 12rem;
+    flex: 0 0 auto;
+}
+
+#slider1,
+#slider2 {
+    width: 95%;
+    height: 15rem;
+    box-shadow: 10px 10px 10px #353535;
+    text-align: center;
+}
+
+.slider_image {
+    width: 100%;
+    height: 100%;
+}
+
+body[data_theme="light"] {
+    background-color: #f4f4f4ff;
+    color: #222;
+    transition: all 0.3s ease;
+}
+
+body[data_theme="dark"] {
+    background-color: #222;
+    color: #f4f4f4ff;
+    transition: all 0.3s ease;
+}
